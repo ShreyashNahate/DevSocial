@@ -1,0 +1,8 @@
+{
+  "/(tabs)/profile/[username]/page": "app/(tabs)/profile/[username]/page.js",
+  "/(tabs)/stories/page": "app/(tabs)/stories/page.js",
+  "/(tabs)/pulse/page": "app/(tabs)/pulse/page.js",
+  "/(tabs)/experimental/page": "app/(tabs)/experimental/page.js",
+  "/(tabs)/snippets/page": "app/(tabs)/snippets/page.js",
+  "/(tabs)/calendar/page": "app/(tabs)/calendar/page.js"
+}
